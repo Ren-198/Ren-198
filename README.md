@@ -12,7 +12,7 @@ My name is Rishi Patel and I am an 18 year old attempting to delve deep into the
 
 ## 🔧 Currently Working On
 
-- [1-AI](https://1-ai-nine.vercel.app)
-- 1-AI CRM : Currently building my own CRM with back-end and front-end functionality for a start-up.
+- [1-AI](https://1-ai-nine.vercel.app): Creating my own AI-receptionist start-up. Currently creating the CRM to store caller information and further make businesses become more efficient with client relationships.
+
   
 ---
